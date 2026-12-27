@@ -1,4 +1,4 @@
-# Erdős Problem #53 — exact finite shadow in [1,40]
+# Pairwise sum–product table in [1,40] (re-aimed; not Erdős #53 as stated)
 
 Erdős–Szemerédi (#53) asked, in one form, whether a finite set of
 integers must determine many distinct sums or products of distinct
@@ -40,3 +40,14 @@ runs a second, descending-order C search for n=8,9, and a pure-Python
 independent check (witness values, minimiser counts for n<=7 by
 direct combinations in [1,20] plus the C table, and negative
 controls: perturbed witnesses and a tampered table entry must fail).
+
+## Correction / re-aiming (Reviewer note (Erdős Problem a Day review, 2026-12-27, submission 1r9mi3: VERIFIED as a table)
+
+Erdős Problem #53 counts sums and products of arbitrary subsets of A,
+not just pairs. The table above is therefore re-aimed and must be read
+only as a **pairwise** sum–product table: U(A) counts a+b and ab for
+distinct pairs a<b only. These minima do not speak to #53 in its
+all-subsets form, and no claim about that form is made here; computing
+the all-subsets version would be a different table. Wording above
+calling this a finite shadow of #53 is superseded by this note. Still
+finite/partial, not a complete solution, no prize.
